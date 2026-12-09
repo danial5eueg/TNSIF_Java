@@ -8,6 +8,14 @@ public class TypeCastingDemo {
 		double totalPrice=quantity*pricePeritem;
 		
 		
+		
+		
+		
+		
+		
+		
+		
+		
 		double discount=10.75;
 		int roundedDiscount= (int)discount;
 		double finalAmount= totalPrice - roundedDiscount;
